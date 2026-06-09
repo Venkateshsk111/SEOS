@@ -1,0 +1,3 @@
+import AuditForm from '@/components/AuditForm';
+export const metadata={title:'Contact SearchOps Global',description:'Contact SearchOps Global for contractor SEO, local SEO and AI visibility services.'}
+export default function Contact(){return <section className="page-hero"><div className="container two"><div><span className="eyebrow">Contact</span><h1>Let’s review your search growth opportunity.</h1><p className="lead">Send your website and growth challenge. We will identify where rankings, AI search, local visibility, CTAs or tracking may be leaking revenue.</p></div><AuditForm/></div></section>}

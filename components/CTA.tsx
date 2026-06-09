@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function CTA(){return <div className="section"><div className="container"><div className="cta-band"><div><h2>Find where your search revenue is leaking.</h2><p>Get a practical audit across SEO, AI search, local visibility, content, CTAs and lead tracking.</p></div><Link href="/free-audit" className="btn primary">Get Free Growth Audit</Link></div></div></div>}
